@@ -1,0 +1,149 @@
+{
+ "spider": "",
+ "sites": [
+  {
+   "key": "红牛采集0",
+   "name": "红牛采集",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "360采集1",
+   "name": "360采集",
+   "api": "https://360zy.com/api.php/provide/vod?",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "360资源2",
+   "name": "360资源",
+   "api": "https://360zy.com/api.php/provide/vod/?ac=list",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "360资源ZZ3",
+   "name": "360资源ZZ",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "金鹰资源4",
+   "name": "金鹰资源",
+   "api": "https://jyzyapi.com/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "金鹰资源25",
+   "name": "金鹰资源2",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "爱坤影视6",
+   "name": "爱坤影视",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "森林采集7",
+   "name": "森林  采集",
+   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "采集视频38",
+   "name": "采集视频3",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "155采集9",
+   "name": "155  采集",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "沙鱼采集10",
+   "name": "沙鱼  采集",
+   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "辣椒采集11",
+   "name": "辣椒  采集",
+   "api": "https://apilj.com/api.php/provide/vod/",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "魔都影视12",
+   "name": "魔都影视",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "爱奇艺资源13",
+   "name": "爱奇艺资源",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  },
+  {
+   "key": "魔都资源14",
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+   "type": 1,
+   "filterable": 0,
+   "spider": ""
+  }
+ ],
+ "lives": [
+  {
+   "name": "欧洲综合",
+   "type": 0,
+   "url": "https://iptv-org.github.io/iptv/regions/eur.m3u",
+   "group": "all",
+   "epg": ""
+  },
+  {
+   "name": "意大利",
+   "type": 0,
+   "url": "https://iptv-org.github.io/iptv/countries/it.m3u",
+   "group": "all",
+   "epg": ""
+  },
+  {
+   "name": "官方免费台",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+   "group": "all",
+   "epg": ""
+  }
+ ],
+ "parses": []
+}
