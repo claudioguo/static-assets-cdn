@@ -84,23 +84,23 @@
  ],
  "lives": [
   {
-   "name": "欧洲综合",
+   "name": "中文直播",
    "type": 0,
-   "url": "https://iptv-org.github.io/iptv/regions/eur.m3u",
+   "url": "https://raw.githubusercontent.com/claudioguo/static-assets-cdn/main/live-cn.m3u8",
    "group": "all",
    "epg": ""
   },
   {
-   "name": "意大利",
+   "name": "意大利台",
    "type": 0,
    "url": "https://iptv-org.github.io/iptv/countries/it.m3u",
    "group": "all",
    "epg": ""
   },
   {
-   "name": "官方免费台",
+   "name": "欧洲综合",
    "type": 0,
-   "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+   "url": "https://iptv-org.github.io/iptv/regions/eur.m3u",
    "group": "all",
    "epg": ""
   }
