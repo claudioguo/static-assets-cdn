@@ -7,7 +7,9 @@
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "360采集1",
@@ -15,7 +17,9 @@
    "api": "https://360zy.com/api.php/provide/vod?",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "360资源2",
@@ -23,7 +27,9 @@
    "api": "https://360zy.com/api.php/provide/vod/?ac=list",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "360资源ZZ3",
@@ -31,7 +37,9 @@
    "api": "https://360zyzz.com/api.php/provide/vod",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "金鹰资源4",
@@ -39,7 +47,9 @@
    "api": "https://jyzyapi.com/provide/vod/",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "金鹰资源25",
@@ -47,7 +57,9 @@
    "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "爱坤影视6",
@@ -55,7 +67,9 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   },
   {
    "key": "采集视频38",
@@ -63,7 +77,9 @@
    "api": "https://ikunzyapi.com/api.php/provide/vod",
    "type": 1,
    "filterable": 0,
-   "spider": ""
+   "spider": "",
+   "exclude": "伦理|擦边|福利|头条",
+   "quick": 0
   }
  ],
  "lives": [
